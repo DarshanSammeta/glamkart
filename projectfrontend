@@ -1,0 +1,38 @@
+src/
+├── app/
+│   ├── page.tsx               // Home
+│   ├── shop/
+│   │   └── page.tsx
+│   ├── product/
+│   │   └── [slug]/page.tsx
+│   ├── cart/
+│   │   └── page.tsx
+│   ├── checkout/
+│   │   └── page.tsx
+│   ├── login/
+│   └── register/
+│
+├── components/
+│   ├── layout/
+│   │   ├── Navbar.tsx
+│   │   ├── Footer.tsx
+│   │   └── CategoryBar.tsx
+│   ├── home/
+│   │   ├── Banner.tsx
+│   │   ├── CategoryCards.tsx
+│   │   └── ProductSection.tsx
+│   ├── product/
+│   │   ├── ProductCard.tsx
+│   │   └── ProductFilters.tsx
+│   ├── cart/
+│   │   └── CartDrawer.tsx
+│
+├── redux/
+│   ├── store.ts
+│   ├── cartSlice.ts
+│   └── authSlice.ts
+│
+├── services/
+│   └── api.ts
+│
+└── utils/
